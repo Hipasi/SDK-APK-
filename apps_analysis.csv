@@ -1,0 +1,11 @@
+app_name,package_name,category,detected_sdks,detection_evidence
+СберБанк Онлайн,ru.sberbankmobile,Финансы,"sber-id,sberpay,appmetrica,rustore-push","Пакеты ru.sberbank/io.appmetrica, записи push-сервисов в AndroidManifest.xml"
+Т-Банк,com.idamob.tinkoff.android,Финансы,"tbank-acquiring,appmetrica,sentry","Префиксы ru.tinkoff.acquiring и io.sentry, нативные библиотеки аналитики"
+ВКонтакте,com.vkontakte.android,Социальные сети,"vk-id,vk-auth,mytracker,rustore-push","Пакеты com.vk.id/com.my.tracker, ресиверы RuStore Push"
+Ozon,ru.ozon.app.android,Покупки,"appmetrica,mytracker,rustore-billing","Префиксы io.appmetrica.analytics и ru.rustore.sdk.billingclient"
+Wildberries,com.wildberries.ru,Покупки,"appmetrica,yandex-ads,rustore-push","Теги метаданных в AndroidManifest.xml и пакеты io.appmetrica"
+Яндекс Карты,ru.yandex.yandexmaps,Навигация,"yandex-mapkit,appmetrica,sentry","Библиотеки libmaps-mobile.so и пакеты com.yandex.mapkit"
+2ГИС,ru.dublgis.dgismobile,Навигация,"2gis-mapkit,appmetrica","Нативная библиотека libdgis_sdk.so и префиксы ru.dgis.sdk"
+Авито,com.avito.android,Покупки,"mytracker,rustore-push,sentry","Пакеты com.my.tracker и io.sentry в DEX-слоях"
+Rutube,ru.rutube.app,Видео,"vk-id,yandex-ads,appmetrica","Интеграция VK ID, рекламные активности Яндекс и метрики"
+Госуслуги,ru.gosuslugi.android,Инструменты,"rustore-update,sentry,huawei-hms-push","Проверка обновлений, crash-репортинг и ресиверы push-уведомлений"

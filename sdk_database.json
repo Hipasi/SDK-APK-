@@ -1,0 +1,148 @@
+{
+  "sdks": [
+    {
+      "id": "rustore-push",
+      "name": "RuStore Push SDK",
+      "category": "push",
+      "package_prefixes": ["ru.rustore.sdk.push"],
+      "manifest_signatures": ["ru.rustore.sdk.push.MessagingService"],
+      "native_libs": [],
+      "official_repo": "https://github.com/RuStore/push-sdk"
+    },
+    {
+      "id": "rustore-billing",
+      "name": "RuStore Billing / Pay SDK",
+      "category": "payments",
+      "package_prefixes": ["ru.rustore.sdk.billingclient", "ru.rustore.sdk.pay"],
+      "manifest_signatures": ["ru.rustore.sdk.billingclient"],
+      "native_libs": [],
+      "official_repo": "https://github.com/RuStore/billingclient-sdk"
+    },
+    {
+      "id": "rustore-review",
+      "name": "RuStore Review SDK",
+      "category": "analytics",
+      "package_prefixes": ["ru.rustore.sdk.review"],
+      "manifest_signatures": ["ru.rustore.sdk.review"],
+      "native_libs": [],
+      "official_repo": "https://github.com/RuStore/review-sdk"
+    },
+    {
+      "id": "rustore-update",
+      "name": "RuStore App Update SDK",
+      "category": "analytics",
+      "package_prefixes": ["ru.rustore.sdk.appupdate"],
+      "manifest_signatures": ["ru.rustore.sdk.appupdate"],
+      "native_libs": [],
+      "official_repo": "https://github.com/RuStore/appupdate-sdk"
+    },
+    {
+      "id": "appmetrica",
+      "name": "AppMetrica SDK",
+      "category": "analytics",
+      "package_prefixes": ["io.appmetrica.analytics", "com.yandex.metrica"],
+      "manifest_signatures": ["io.appmetrica.analytics.internal.AppMetricaService"],
+      "native_libs": ["libappmetrica_native_metrica.so"],
+      "official_repo": "https://github.com/appmetrica/appmetrica-sdk-android"
+    },
+    {
+      "id": "yandex-mapkit",
+      "name": "Yandex MapKit SDK",
+      "category": "maps",
+      "package_prefixes": ["com.yandex.mapkit"],
+      "manifest_signatures": ["com.yandex.mapkit"],
+      "native_libs": ["libmaps-mobile.so", "libyandex_maps_native.so"],
+      "official_repo": "https://github.com/yandex/mapkit-android-demo"
+    },
+    {
+      "id": "vk-id",
+      "name": "VK ID SDK",
+      "category": "auth",
+      "package_prefixes": ["com.vk.id"],
+      "manifest_signatures": ["VKIDRedirectActivity"],
+      "native_libs": [],
+      "official_repo": "https://github.com/VKCOM/vkid-android-sdk"
+    },
+    {
+      "id": "sberpay",
+      "name": "SberPay SDK",
+      "category": "payments",
+      "package_prefixes": ["ru.sberbank.sberpay", "sberid.sdk.global"],
+      "manifest_signatures": ["SberPayActivity"],
+      "native_libs": [],
+      "official_repo": "https://github.com/sberbank-ai"
+    },
+    {
+      "id": "tbank-acquiring",
+      "name": "T-Bank / Tinkoff Acquiring SDK",
+      "category": "payments",
+      "package_prefixes": ["ru.tinkoff.acquiring"],
+      "manifest_signatures": ["ru.tinkoff.acquiring"],
+      "native_libs": [],
+      "official_repo": "https://github.com/Tinkoff/acquiring-sdk-android"
+    },
+    {
+      "id": "mytracker",
+      "name": "MyTracker SDK",
+      "category": "analytics",
+      "package_prefixes": ["com.my.tracker"],
+      "manifest_signatures": ["com.my.tracker"],
+      "native_libs": [],
+      "official_repo": "https://github.com/my-tracker/mytracker-sdk-android"
+    },
+    {
+      "id": "huawei-hms-push",
+      "name": "Huawei HMS Push Kit",
+      "category": "push",
+      "package_prefixes": ["com.huawei.hms.push"],
+      "manifest_signatures": ["com.huawei.hms.support.api.push.PushMsgReceiver"],
+      "native_libs": [],
+      "official_repo": "https://github.com/HMS-Core/hms-push-sdk"
+    },
+    {
+      "id": "yandex-ads",
+      "name": "Yandex Mobile Ads SDK",
+      "category": "ads",
+      "package_prefixes": ["com.yandex.mobile.ads"],
+      "manifest_signatures": ["com.yandex.mobile.ads.AdActivity"],
+      "native_libs": [],
+      "official_repo": "https://github.com/yandexmobile/yandex-ads-sdk-android"
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry Android SDK",
+      "category": "crash_reporting",
+      "package_prefixes": ["io.sentry"],
+      "manifest_signatures": ["io.sentry.android.core.SentryInitProvider"],
+      "native_libs": ["libsentry-android.so"],
+      "official_repo": "https://github.com/getsentry/sentry-java"
+    },
+    {
+      "id": "2gis-mapkit",
+      "name": "2GIS Map SDK",
+      "category": "maps",
+      "package_prefixes": ["ru.dgis.sdk"],
+      "manifest_signatures": ["ru.dgis.sdk"],
+      "native_libs": ["libdgis_sdk.so"],
+      "official_repo": "https://github.com/2gis/sdk-android-sample"
+    },
+    {
+      "id": "vk-auth",
+      "name": "VK SDK / Auth",
+      "category": "auth",
+      "package_prefixes": ["com.vk.api.sdk"],
+      "manifest_signatures": ["com.vk.api.sdk.VKServiceActivity"],
+      "native_libs": [],
+      "official_repo": "https://github.com/VKCOM/vk-android-sdk"
+    },
+    {
+      "id": "sber-id",
+      "name": "Sber ID SDK",
+      "category": "auth",
+      "package_prefixes": ["ru.sberbank.sberid", "sberid.sdk.global"],
+      "manifest_signatures": ["SberIdActivity"],
+      "native_libs": [],
+      "official_repo": "https://github.com/sberbank-ai"
+    }
+  ]
+}
